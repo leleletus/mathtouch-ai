@@ -1,0 +1,10 @@
+{
+  "parametros": 35674,
+  "onnx_kb": 142.2,
+  "epocas": 14,
+  "exactitud_mnist_test_pct": 99.63,
+  "exactitud_test_aumentado_pct": 98.89,
+  "exactitud_test_binarizado_pct": 99.58,
+  "latencia_ms_escritorio": 0.335,
+  "nota": "Medido en MNIST. La exactitud con trazos reales de niños hay que medirla con la telemetría de la app."
+}

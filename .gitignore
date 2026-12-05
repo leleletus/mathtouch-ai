@@ -1,0 +1,28 @@
+# Dependencias y compilados (se regeneran)
+node_modules/
+dist/
+venv/
+__pycache__/
+*.pyc
+
+# Copia del runtime de MediaPipe (la genera `npm run assets`)
+public/mediapipe/
+
+# Datos de entrenamiento que se descargan
+data/
+
+# Android
+android/app/build/
+android/build/
+android/.gradle/
+android/local.properties
+android/app/src/main/assets/public/
+android/capacitor-cordova-android-plugins/
+*.keystore
+*.jks
+
+# Local
+backups/
+.vscode/
+.idea/
+.DS_Store

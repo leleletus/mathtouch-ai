@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Fondo de la ventana: el mismo que el de la app web (tema claro). -->
+    <color name="app_background">#F4F6FF</color>
+</resources>

@@ -1,0 +1,75 @@
+{
+  "nota": "3000 alumnos simulados × 40 ejercicios, empezando en nivel 1. El oráculo conoce la habilidad real y marca el techo alcanzable. Resultados de simulación: hay que validarlos con datos reales.",
+  "politicas": {
+    "fijo_nivel_1": {
+      "en_nivel_optimo_pct": 38.3,
+      "en_nivel_optimo_tras_10_pct": 37.8,
+      "a_un_nivel_o_menos_pct": 57.9,
+      "error_medio_niveles": 1.36,
+      "desvio_medio_del_80pct": 0.174,
+      "aciertos_pct": 82.7,
+      "ejercicios_hasta_nivel_optimo": 23.9,
+      "cambios_de_nivel_por_sesion": 0.0
+    },
+    "fijo_nivel_3": {
+      "en_nivel_optimo_pct": 19.5,
+      "en_nivel_optimo_tras_10_pct": 19.9,
+      "a_un_nivel_o_menos_pct": 54.3,
+      "error_medio_niveles": 1.262,
+      "desvio_medio_del_80pct": 0.321,
+      "aciertos_pct": 54.8,
+      "ejercicios_hasta_nivel_optimo": 31.4,
+      "cambios_de_nivel_por_sesion": 0.0
+    },
+    "reglas": {
+      "en_nivel_optimo_pct": 49.9,
+      "en_nivel_optimo_tras_10_pct": 52.2,
+      "a_un_nivel_o_menos_pct": 86.4,
+      "error_medio_niveles": 0.678,
+      "desvio_medio_del_80pct": 0.198,
+      "aciertos_pct": 63.9,
+      "ejercicios_hasta_nivel_optimo": 3.9,
+      "cambios_de_nivel_por_sesion": 5.99
+    },
+    "bayes": {
+      "en_nivel_optimo_pct": 62.7,
+      "en_nivel_optimo_tras_10_pct": 68.7,
+      "a_un_nivel_o_menos_pct": 92.5,
+      "error_medio_niveles": 0.479,
+      "desvio_medio_del_80pct": 0.148,
+      "aciertos_pct": 70.8,
+      "ejercicios_hasta_nivel_optimo": 4.1,
+      "cambios_de_nivel_por_sesion": 7.29
+    },
+    "random_forest": {
+      "en_nivel_optimo_pct": 62.4,
+      "en_nivel_optimo_tras_10_pct": 66.9,
+      "a_un_nivel_o_menos_pct": 91.7,
+      "error_medio_niveles": 0.497,
+      "desvio_medio_del_80pct": 0.142,
+      "aciertos_pct": 73.4,
+      "ejercicios_hasta_nivel_optimo": 5.4,
+      "cambios_de_nivel_por_sesion": 6.14
+    },
+    "mlp": {
+      "en_nivel_optimo_pct": 62.6,
+      "en_nivel_optimo_tras_10_pct": 67.3,
+      "a_un_nivel_o_menos_pct": 92.0,
+      "error_medio_niveles": 0.488,
+      "desvio_medio_del_80pct": 0.144,
+      "aciertos_pct": 72.4,
+      "ejercicios_hasta_nivel_optimo": 4.8,
+      "cambios_de_nivel_por_sesion": 6.51
+    },
+    "oraculo": {
+      "en_nivel_optimo_pct": 98.5,
+      "en_nivel_optimo_tras_10_pct": 100.0,
+      "a_un_nivel_o_menos_pct": 99.0,
+      "error_medio_niveles": 0.033,
+      "desvio_medio_del_80pct": 0.097,
+      "aciertos_pct": 73.3,
+      "ejercicios_hasta_nivel_optimo": 0.6,
+      "cambios_de_nivel_por_sesion": 0.75
+    }
+  }
+}

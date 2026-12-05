@@ -1,0 +1,14 @@
+{
+  "appId": "ai.mathtouch.app",
+  "appName": "MathTouch AI",
+  "webDir": "dist",
+  "android": {
+    "backgroundColor": "#f4f6ff"
+  },
+  "plugins": {
+    "SystemBars": {
+      "insetsHandling": "native",
+      "initialViewportFitValueHint": "cover"
+    }
+  }
+}

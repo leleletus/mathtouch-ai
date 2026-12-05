@@ -1,0 +1,129 @@
+{
+  "nota": "Datos simulados (alumnos con habilidad latente). La etiqueta depende de la habilidad oculta, no de las variables observables, por eso ningún modelo llega a 100 %.",
+  "features": [
+    "acc5",
+    "acc10",
+    "acc_level",
+    "rt_ratio5",
+    "last_rt_ratio",
+    "consec_errors",
+    "streak",
+    "level",
+    "n_at_level",
+    "last_correct",
+    "guess_rate",
+    "n_obs"
+  ],
+  "train_rows": 240000,
+  "test_rows": 80000,
+  "class_balance_test": [
+    0.4014,
+    0.3751,
+    0.2235
+  ],
+  "models": {
+    "rules": {
+      "accuracy": 0.5634,
+      "f1_macro": 0.5678,
+      "confusion_matrix": [
+        [
+          16966,
+          11964,
+          3183
+        ],
+        [
+          6098,
+          16293,
+          7619
+        ],
+        [
+          522,
+          5543,
+          11812
+        ]
+      ]
+    },
+    "bayes": {
+      "accuracy": 0.8065,
+      "f1_macro": 0.8002,
+      "confusion_matrix": [
+        [
+          27585,
+          3998,
+          530
+        ],
+        [
+          2970,
+          23047,
+          3993
+        ],
+        [
+          279,
+          3709,
+          13889
+        ]
+      ]
+    },
+    "random_forest": {
+      "accuracy": 0.7821,
+      "f1_macro": 0.7721,
+      "confusion_matrix": [
+        [
+          27041,
+          4671,
+          401
+        ],
+        [
+          3553,
+          23768,
+          2689
+        ],
+        [
+          524,
+          5594,
+          11759
+        ]
+      ],
+      "onnx_kb": 445.5,
+      "latency_ms_desktop": 0.0079,
+      "feature_importances": {
+        "level": 0.3149,
+        "acc_level": 0.2305,
+        "rt_ratio5": 0.1149,
+        "acc10": 0.0703,
+        "streak": 0.0676,
+        "consec_errors": 0.0575,
+        "last_rt_ratio": 0.0542,
+        "last_correct": 0.0368,
+        "acc5": 0.0349,
+        "n_at_level": 0.0152,
+        "guess_rate": 0.0018,
+        "n_obs": 0.0016
+      }
+    },
+    "mlp": {
+      "accuracy": 0.7955,
+      "f1_macro": 0.7877,
+      "confusion_matrix": [
+        [
+          27913,
+          3666,
+          534
+        ],
+        [
+          3956,
+          22554,
+          3500
+        ],
+        [
+          507,
+          4200,
+          13170
+        ]
+      ],
+      "onnx_kb": 8.4,
+      "latency_ms_desktop": 0.0097,
+      "parameters": 1875
+    }
+  }
+}

@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Icono adaptable: círculo blanco con un "+" y un punto amarillo. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M54,54m-24,0a24,24 0,1 1,48 0a24,24 0,1 1,-48 0" />
+    <path
+        android:pathData="M43,54h22M54,43v22"
+        android:strokeColor="#5B5BF0"
+        android:strokeWidth="6.5"
+        android:strokeLineCap="round" />
+    <path
+        android:fillColor="#FFB800"
+        android:pathData="M75,33m-7,0a7,7 0,1 1,14 0a7,7 0,1 1,-14 0" />
+</vector>

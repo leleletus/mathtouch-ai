@@ -1,0 +1,38 @@
+{
+  "name": "mathtouch-ai",
+  "version": "2.0.0",
+  "description": "MathTouch AI — práctica de matemáticas adaptativa con IA en el dispositivo (100 % offline)",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "assets": "node scripts/copy-runtime-assets.mjs",
+    "build": "npm run assets && tsc --noEmit && vite build",
+    "preview": "vite preview",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "e2e": "node scripts/e2e.mjs",
+    "android:sync": "npm run build && cap sync android",
+    "android:apk": "npm run android:sync && cd android && ./gradlew assembleDebug",
+    "android:run": "npm run android:sync && cap run android"
+  },
+  "license": "MIT",
+  "dependencies": {
+    "@capacitor/android": "^8.6.2",
+    "@capacitor/core": "^8.6.2",
+    "@capacitor/filesystem": "^8.1.5",
+    "@capacitor/share": "^8.0.3",
+    "@fontsource-variable/nunito": "^5.2.0",
+    "@mediapipe/tasks-vision": "^1.2.3",
+    "onnxruntime-web": "^1.31.1",
+    "preact": "^11.2.0"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "^8.6.2",
+    "@preact/preset-vite": "^2.10.6",
+    "playwright": "^1.65.0",
+    "typescript": "^7.0.2",
+    "vite": "^8.3.8",
+    "vitest": "^5.1.0"
+  }
+}
